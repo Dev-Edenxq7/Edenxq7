@@ -23,7 +23,7 @@
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts)](https://skillicons.dev)
 
 ### In the back-end:
-[![My Skills](https://skillicons.dev/icons?i=py,nodejs)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,nodejs,c)](https://skillicons.dev)
 
 ### Frameworks:
 ![My Skills](https://skillicons.dev/icons?i=react)
